@@ -489,4 +489,3 @@ var sourceCode=`
     
     message Congrats! You beat the game!
     message Thanks for playing!`;
-compile(["restart"],sourceCode);
