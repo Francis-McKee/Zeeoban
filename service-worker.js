@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "zeeoban-v4";
+const CACHE_NAME = "zeeoban-v5";
 
 const APP_FILES = [
   "./",
