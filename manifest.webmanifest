@@ -1,0 +1,12 @@
+
+{
+  "name": "Zeeoban",
+  "short_name": "Zeeoban",
+  "description": "A Sokoban puzzle game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#222222",
+  "theme_color": "#222222"
+}
